@@ -3,6 +3,8 @@
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/telegram-bot)
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/telegram-bot)
 
+<a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 ### 1) Overview
 **Telegram-Bot** is a simple proof of concept **Java Spring Boot** application designed to get your custom _Telegram Bot_ up and running in minutes.
 Instead of dealing with confusing setup files and complex integrations, this project handles the basic connection and event tracking right out of the box.
